@@ -9,7 +9,7 @@ gem "pg", "~> 1.1"
 gem "puma", ">= 5.0"
 gem "bootsnap", require: false
 
-gem "graphql", "~> 2.3"
+gem "graphql", "~> 2.6"
 gem "grpc", "~> 1.65"
 
 group :development do
